@@ -18,15 +18,15 @@ master
     - /DOCS/tips: 모두가 볼 팁
 - (HW) 
     - /HW/DOCS/idea: HW가 볼 기획 내용
-    - /DOCS/tips: HW 볼 팁 내용
+    - /HW/DOCS/tips: HW 볼 팁 내용
     - /HW: 개발 내용을 dir 등 사용하여 기재
 - (FE)
     - /FE/DOCS/idea: FE가 볼 기획 내용
-    - /DOCS/tips: FE가 볼 팁 내용
+    - /FE/DOCS/tips: FE가 볼 팁 내용
     - /FE: 개발 내용을 dir 등 사용하여 기재
 - (BE)
     - /BE/DOCS/idea: BE가 볼 기획 내용
-    - /DOCS/tips: BE가 볼 팁 내용
+    - /BE/DOCS/tips: BE가 볼 팁 내용
     - /BE: 개발 내용을 dir 등 사용하여 기재
 
 ## Commit message
