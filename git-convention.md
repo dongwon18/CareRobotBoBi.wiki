@@ -44,7 +44,7 @@ type: feat,fix,docs, style,refactor,test,chore 중 택 1
 - REFACTOR: 코드 리팩토링
 - TEST: 테스트 코드, 리팩토링 테스트 코드 추가
 - CHORE: 빌드 업무 수정, 패키지 매니저 수정(ex .gitignore 수정 같은 경우)
-
+- TIPS: 개발에 도움이 되는 내용
 ### 예시
 
 - jira 이슈 BOBI-12 기록할 곳 정하기 에 관련된 commit 작성 시
@@ -69,6 +69,7 @@ type: feat,fix,docs, style,refactor,test,chore 중 택 1
 ################
 # [제목쓰는 란]
 
+
 ################
 # 본문(구체적인 내용)을 아랫줄에 작성
 # 이전에 어떤 문제가 있었는지, 왜 바꿨는지 얘기
@@ -83,6 +84,7 @@ type: feat,fix,docs, style,refactor,test,chore 중 택 1
 # REFACT : 코드 리팩토링
 # STYLE : 코드 의미에 영향을 주지 않는 변경사항
 # CHORE : 빌드 부분 혹은 패키지 매니저 수정사항
+# TIPS: 개발에 도움이 되는 내용
 # 
 # 예) - type: CHORE
       - Writing rule was not fixed
