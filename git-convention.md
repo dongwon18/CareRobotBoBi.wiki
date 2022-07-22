@@ -29,6 +29,20 @@ master
     - /BE/DOCS/tips: BE가 볼 팁 내용
     - /BE: 개발 내용을 dir 등 사용하여 기재
 
+## 유의 사항
+
+- `git add .` 사용 지양
+    - git add 할 때 혹시 내가 삭제하면 안 되는 파일을 삭제했을 수도 있으니까 본인이 바꾼 파일만 git add ./바꾼 파일 하는 게 좋음(merge 시 충돌 방지)
+        
+        ```
+        $ git add ./새로운 폴더/*                // 새로운 폴더 + 폴더 내 내용 들어감
+        $ git add ./바꾼 파일(혹은 새로운 파일)  // 바꾼 파일 들어감
+        ```
+        
+- 혹시 모르니 기본 개발은 git dir 이 아닌 다른 폴더에서 진행 후 다 된 사항을 git dir에 옮기는 것도 방법
+- 다른 사람이 쓰고 있는 feature branch를 가능한 같이 사용하지 않기!
+- 해당 feature가 다 개발되고 나면 merge&feature branch 삭제
+
 ## Commit message
 
 YYMMDD [jira 이슈 번호] 첫 글자 대문자, 명령형 제목

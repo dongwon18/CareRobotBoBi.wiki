@@ -10,3 +10,4 @@
 # 회계 장부
 # Tips
 - [git merge tip](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/git-merge-tip)
+- [git branch tip](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/git-branch-tip)
