@@ -1,6 +1,7 @@
 # [Home](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/home)
 # 회의록
 - [git convention](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/git-convention)
+- [code convention](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/code-convention)
 - [story](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/story)
 - [ideas](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/ideas)
 - [essential function](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/essential-function)
