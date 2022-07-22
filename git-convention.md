@@ -91,4 +91,8 @@ type: feat,fix,docs, style,refactor,test,chore 중 택 1
 # [본문 쓰는 란]
 
 ```
+
+```
+git config --global commit.template ./.gitmessage.txt
+```
 last modified on 15 July, 2022
