@@ -9,7 +9,7 @@
 - [story](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/story)
 - [ideas](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/ideas)
 - [essential function](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/essential-function)
-- [ERD](https://drive.google.com/file/d/1e6El_D228xzqaP534POzT-Vl1w4vDHrS/view?usp=sharing)
+- [ERD](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/erd)
 - [WAVEGO code breakdown](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/WAVEGO-code-breakdown)
 - [test list](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/test-list)
 ## [회계 장부](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/account-records)
