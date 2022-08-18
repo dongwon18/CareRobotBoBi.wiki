@@ -12,6 +12,7 @@
 - [ERD](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/erd)
 - [WAVEGO code breakdown](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/WAVEGO-code-breakdown)
 - [test list](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/test-list)
+- [future works](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/future-works)
 ## [회계 장부](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/account-records)
 ## Tips
 - [git merge tip](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/git-merge-tip)
