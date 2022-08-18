@@ -374,3 +374,5 @@
     - 카메라 초기화
     - wifi 초기화
     - 카메라 서버 시작
+
+last modified on 18 Aug, 2022

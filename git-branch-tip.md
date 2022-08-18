@@ -26,3 +26,5 @@ $ (master) git add ./새로운 파일   // 새로운 파일 올리기
 $ (master) git commit
 $ (master) git push origin master  // master branch에 해당 파일 올림
 ```
+
+last modified on 18 Aug, 2022

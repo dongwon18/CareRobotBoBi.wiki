@@ -1,4 +1,5 @@
 # versions
+- 세부 package, library 버전은 각 기능의 requirements, package.json 참고
 ## EC2
 - Ubuntu 20.04 LTS
 - MySQL Ver 8.0.29-0ubuntu0.20.04.3 for Linux on x86_64 ((Ubuntu))
@@ -39,3 +40,5 @@
     ```
     Raspberry Pi 4 Model B Rev 1.2
     ```
+
+last modified on 18 Aug, 2022
