@@ -8,6 +8,7 @@
     - `python` 대신 `python3` 사용해야 함
 ## Local
 - Django 3.2.12 (최신 버전 X, 하위 버전 사용!)
+- React 18.2.0
 ## RPI
 - python2 2.7.16
 - python3 3.7.3
