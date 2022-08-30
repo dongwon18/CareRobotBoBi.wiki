@@ -60,33 +60,6 @@
 
 > for more info, visit our [**wiki!!**](https://lab.ssafy.com/s07-webmobile3-sub2/S07P12A208/-/wikis/home)
 
-
-
-## Git Structure
-
-`master`
-
-- [/DOCS](./DOCS): 아이디어 기획, 개발 팁, 시연 영상(UCC) 등의 문서 정리
-- [/exec](./exec): 포팅 매뉴얼, 시연 시나리오 등 최종 제출 문서
-- [/HW](./HW): 하드웨어 개발 내용
-  - [/HW/DESIGN](./HW/DESIGN): 외관을 위한 3D 모델링 파일
-  - [/HW/DOCS](./HW/DOCS): HW 전체에서 볼 문서
-  - [/HW/GESTURE_SENSOR](./HW/GESTURE_SENSOR): 터치 센서, 친밀도 관련 파일
-  - [/HW/MQTT](./HW/MQTT): 웹&로봇 간 통신을 위한 MQTT 파일
-  - [/HW/OBJECT_DETECTION](./HW/OBJECT_DETECTION): 아이 학습 데이터 + 학습 시킨 xml 파일
-  - [/HW/OPENCV](./HW/OPENCV): 타겟 detect + following 파일
-  - [/HW/SENSORS](./HW/SENSORS): 각종 센서 연결법 + testing 파일
-  - [/HW/STREAMING](./HW/STREAMING): YouTube live 연결법
-  - [/HW/VOICE_DETECTION](./HW/VOICE_DETECTION): 음성 인식과 상응하는 로봇 표정 파일
-  - [/HW/WAVEGO](./HW/WAVEGO): 로봇 구동을 위한 아두이노 파일
-- [/WEB](./WEB): 웹페이지 개발 내용
-  - [/WEB/BE](./WEB/BE): Django 백엔드 프로젝트 파일
-  - [/WEB/FE](./WEB/FE): React 프론트엔드 프로젝트 파일
-
-  - [/WEB/FE + BE](./WEB/FE + BE): 실제 서버 배포 시 사용하는 프론트엔드 + 백엔드 빌드 파일
-
-
-
 ## Total Architecture
 
 ![total architecture](https://user-images.githubusercontent.com/74483608/187327943-62decf7b-43ef-4209-8aa5-af9efcbf96f0.png)
