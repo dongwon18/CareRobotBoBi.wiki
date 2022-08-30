@@ -1,4 +1,4 @@
-![bobi_dot](/uploads/5bb11524b6443fcfc6b7a4c11398aebc/bobi_dot.png)
+![bobi_dot (1)](https://user-images.githubusercontent.com/74483608/187333870-e4023864-77ac-4286-9b55-a485a8648f5b.png)
 
 
 # BoBi 
