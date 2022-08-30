@@ -2,8 +2,8 @@
 ## [Versions](https://github.com/dongwon18/CareRobotBoBi/wiki/versions)
 ## [Schedule](https://github.com/dongwon18/CareRobotBoBi/wiki/project-schedule)
 ## [Total Architecture](https://github.com/dongwon18/CareRobotBoBi/wiki/total-architecture)
-## [Mid Presentation PPT](https://github.com/dongwon18/CareRobotBoBi/wiki/[공통PJT]-중간-발표-PPT-최종)
-## [Final Presentation PPT](https://github.com/dongwon18/CareRobotBoBi/wiki/[공통PJT]-Bobi__최종발표)
+## [Mid Presentation PPT](https://github.com/dongwon18/CareRobotBoBi/blob/master/DOCS/etc/%5B%EA%B3%B5%ED%86%B5PJT%5D-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C-PPT-%EC%B5%9C%EC%A2%85.pdf)
+## [Final Presentation PPT](https://github.com/dongwon18/CareRobotBoBi/blob/master/DOCS/etc/%5B%EA%B3%B5%ED%86%B5PJT%5D%20Bobi__%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C.pdf)
 ## 회의록
 - [git convention](https://github.com/dongwon18/CareRobotBoBi/wiki/git-convention)
 - [code convention](https://github.com/dongwon18/CareRobotBoBi/wiki/code-convention)
