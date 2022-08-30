@@ -1,6 +1,7 @@
 # Total Architecture  
 
-![total_architecture](/uploads/6aa48867839c48b3a5ac4dc84bdd26d8/total_architecture.png)  
+![total architecture](https://user-images.githubusercontent.com/74483608/187327943-62decf7b-43ef-4209-8aa5-af9efcbf96f0.png)
+
 
 ## Web
 - Youtube live를 홈페이지에 embed

@@ -1,4 +1,4 @@
-[architecture draw.io](https://drive.google.com/file/d/1ItutXJKKdEqkuJnCuXGCVhr5Xcpvmgpk/view?usp=sharing)
+
 # RPI
 
 ## app.py

@@ -1,4 +1,5 @@
-![bobi_dot (1)](https://user-images.githubusercontent.com/74483608/187327299-139763b4-1575-47b3-bc21-dbc8ec2510d4.png)
+![bobi_dot](/uploads/5bb11524b6443fcfc6b7a4c11398aebc/bobi_dot.png)
+
 
 # BoBi 
 `SSAFY 공통 프로젝트`  
@@ -88,7 +89,7 @@
 
 ## Total Architecture
 
-![total architecture refined drawio](https://user-images.githubusercontent.com/74483608/187326252-44f92d68-6f5d-4778-93ff-fe9c54de2672.png)
+![total_architecture](/uploads/6aa48867839c48b3a5ac4dc84bdd26d8/total_architecture.png)
 
 
 ## Members
